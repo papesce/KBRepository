@@ -3,6 +3,8 @@ Curated list of links to websites, blogs, articles, tutorials grouped by technol
 
 # 2026
 
+ ## December
+ - [Hive](https://hivecommons.dev)
  ## November
  - [METR](https://metr.org/es/)
  - [State of P=NP](https://mathatlas.app/p-versus-np/the-state-of-play?utm_source=chatgpt.com)
