@@ -5,6 +5,7 @@ Curated list of links to websites, blogs, articles, tutorials grouped by technol
 
  ## December
  - [Hive](https://hivecommons.dev)
+ - [Harness 2](https://github.com/google-research/harness2)
  ## November
  - [METR](https://metr.org/es/)
  - [State of P=NP](https://mathatlas.app/p-versus-np/the-state-of-play?utm_source=chatgpt.com)
