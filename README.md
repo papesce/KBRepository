@@ -4,6 +4,7 @@ Curated list of links to websites, blogs, articles, tutorials grouped by technol
 # 2026
 
  ## December
+ - [JEPA-360](https://github.com/DeepCybo-PhysAI/360-JEPA)
  - [Hive](https://hivecommons.dev)
  - [Harness 2](https://github.com/google-research/harness2)
  ## November
